@@ -8,7 +8,7 @@ This repository holds the session files produced by a chalk-on-sensor-grid instr
 
 ## What the files are
 
-The instrument is a 14×16 grid of force-sensitive resistors, played with a writing or drawing tool. While playing, the system measures position, pressure, contact area, and their rates of change, and retains only those gestures sufficiently unlike anything already recorded. At the end of a session, whatever was retained is written to `sessions/` as a dated JSON file.
+The instrument is a 14×16 grid of force-sensitive resistors, played with a writing or drawing tool. While playing, the system measures position, pressure, contact area, and their rates of change, and retains only those gestures sufficiently unlike anything already recorded. At the end of a session, whatever was retained is written to `session/` as a dated JSON file.
  
 Filenames are `YYYY-MM-DD_HHMMSS.json`. The date is the record; the time is only there so two sessions in one day cannot collide. In special occasions, such as a performance or a archive recording, it may have additional info to the text file name. 
 
@@ -41,7 +41,7 @@ The archive is never edited, deleted from, or deduplicated. It is only ever samp
 At the start of each session, the instrument reads every file here, keeps a proportion of each according to its age, and builds a k-d tree from the result. While playing, each gesture retrieves its nearest precedent from that tree — a specific past moment, not a category — and what I hear depends on whether I am repeating myself or departing from myself.
 
 ```
-sessions/     one JSON file per sitting, named by date
+session/     one JSON file per sitting, named by date
 scaler.json   the frozen scaler; without it the numbers have no units
 calibration/  the material the scaler was fitted on, kept for provenance
 log.md        additional info when needed 

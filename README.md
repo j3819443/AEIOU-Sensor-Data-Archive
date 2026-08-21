@@ -60,3 +60,7 @@ log.md        additional info when needed
  
 The instrument does not learn to play better. It accumulates evidence of
 having been played.
+
+--- 
+
+The Liscene of this data is CC BY-NC-SA 4.0

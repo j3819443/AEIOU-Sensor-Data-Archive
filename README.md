@@ -1,6 +1,6 @@
 # AEIOU-Sensor-Data-Archive
 
-A dated, immutable record of playing the composition AEIOU (2026), a solo piece for my self-made musical instrument, the Brushing Interface.
+A dated, immutable record of playing the two compositions. AEIOU (2026), a solo piece for my self-made musical instrument, the Brushing Interface. Setting up, Playing, and Drawing AEIOU (2026), a solo performance for the Brushing Interface, a self-made novel musical instrument, webcam, chalk, soldering iron, and plastic bag.
  
 This repository holds the session files produced by a chalk-on-sensor-grid instrument. Each file is one sitting. Nothing here is edited after it is written.
 
